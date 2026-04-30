@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Owl</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <div id="canvas-wrap"></div>
+    <aside id="controls">
+
+      <div class="ctrl-group">
+        <input type="text" id="text-input" value="owl" spellcheck="false" placeholder="skriv text...">
+      </div>
+
+      <div class="ctrl-group">
+        <label>Thickness <span class="val" id="thickness-val">40</span></label>
+        <input type="range" id="thickness" min="4" max="120" value="40">
+      </div>
+
+      <div class="ctrl-group">
+        <label>Taper <span class="val" id="taper-val">0.70</span></label>
+        <input type="range" id="taper" min="0" max="1" step="0.01" value="0.70">
+      </div>
+
+      <div class="ctrl-group">
+        <label>Spray <span class="val" id="spray-val">18</span></label>
+        <input type="range" id="spray" min="0" max="60" value="18">
+      </div>
+
+      <div class="ctrl-group">
+        <label>Variation <span class="val" id="variation-val">0.30</span></label>
+        <input type="range" id="variation" min="0" max="1" step="0.01" value="0.30">
+      </div>
+
+      <div class="ctrl-group">
+        <label>Drips <span class="val" id="drips-val">0.30</span></label>
+        <input type="range" id="drips" min="0" max="1" step="0.01" value="0.30">
+      </div>
+
+      <div class="ctrl-group">
+        <label>Arcs <span class="val" id="arcs-val">0.50</span></label>
+        <input type="range" id="arcs" min="0" max="1" step="0.01" value="0.50">
+      </div>
+
+      <div class="ctrl-group">
+        <label>Flow <span class="val" id="flow-val">0.20</span></label>
+        <input type="range" id="flow" min="0" max="1" step="0.01" value="0.20">
+      </div>
+
+      <div class="ctrl-group">
+        <label>Seed <span class="val" id="seed-val">42</span></label>
+        <input type="range" id="seed" min="0" max="999" step="1" value="42">
+      </div>
+
+      <div class="ctrl-group">
+        <label>Mode</label>
+        <select id="mode">
+          <option value="spray">Spray</option>
+          <option value="fill">Fill</option>
+          <option value="outline">Outline</option>
+        </select>
+      </div>
+
+      <div class="ctrl-bottom">
+        <button id="export-btn">Exportera PNG</button>
+      </div>
+
+    </aside>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.min.js"></script>
+  <script src="letters.js"></script>
+  <script src="sketch.js"></script>
+</body>
+</html>
